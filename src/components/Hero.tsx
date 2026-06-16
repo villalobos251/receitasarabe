@@ -3,13 +3,15 @@ import { ChevronLeft } from 'lucide-react';
 
 export default function Hero() {
   return (
-    <section className="relative min-h-[90vh] flex items-center overflow-hidden">
+    <section className="relative min-h-[90vh] flex items-center overflow-hidden bg-brand-green">
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
         <img
           src="https://back-white-iwmkdhdp.edgeone.app/Kabsa.png"
           alt="مائدة طعام عربية تقليدية - كبسة"
           className="w-full h-full object-cover object-center"
+          fetchpriority="high"
+          loading="eager"
         />
         <div className="absolute inset-0 bg-black/50"></div>
       </div>

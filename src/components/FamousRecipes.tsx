@@ -74,6 +74,8 @@ export default function FamousRecipes() {
                   src={recipe.img} 
                   alt={recipe.name} 
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                  loading="lazy"
+                  referrerPolicy="no-referrer"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-brand-green/80 to-transparent opacity-0 md:group-hover:opacity-100 transition-opacity duration-300"></div>
               </div>

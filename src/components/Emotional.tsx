@@ -14,6 +14,8 @@ export default function Emotional() {
             src="https://back-white-iwmkdhdp.edgeone.app/Fatayer.png" 
             alt="عائلة تجتمع حول المائدة" 
             className="rounded-2xl shadow-xl border border-brand-beige/30"
+            loading="lazy"
+            referrerPolicy="no-referrer"
           />
         </motion.div>
         

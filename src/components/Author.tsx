@@ -16,6 +16,7 @@ export default function Author() {
                 src="https://capable-lime-5sr6sgqf.edgeone.app/expert.png" 
                 alt="الشيف عائشة الحربي" 
                 className="w-full h-full object-cover"
+                loading="lazy"
               />
             </div>
           </div>
