@@ -1,0 +1,6 @@
+{
+  "name": "Dailil Al Wasfat - Traditional Arabic Recipes",
+  "description": "A premium landing page for a digital guide of traditional Arabic recipes, optimized for the Saudi and Gulf market.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
