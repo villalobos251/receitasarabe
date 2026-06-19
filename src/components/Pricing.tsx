@@ -83,6 +83,29 @@ export default function Pricing() {
                 </div>
               </div>
             </div>
+
+            {/* Country Conversion Table */}
+            <div className="max-w-md mx-auto mb-6 p-4 rounded-xl bg-gray-50 border border-gray-100/80 shadow-sm text-right">
+              <h4 className="font-bold text-brand-text mb-3 text-sm md:text-base border-b border-gray-200 pb-2">السعر التقريبي بعملتك المحلية:</h4>
+              <ul className="space-y-3 text-sm md:text-base text-gray-700 font-medium">
+                <li className="flex justify-start items-center">
+                  <span className="text-xl w-8 flex-shrink-0 text-right">🇸🇦</span>
+                  <span>السعودية: 37 ريال سعودي تقريباً</span>
+                </li>
+                <li className="flex justify-start items-center">
+                  <span className="text-xl w-8 flex-shrink-0 text-right">🇦🇪</span>
+                  <span>الإمارات: 36 درهم إماراتي تقريباً</span>
+                </li>
+                <li className="flex justify-start items-center">
+                  <span className="text-xl w-8 flex-shrink-0 text-right">🇶🇦</span>
+                  <span>قطر: 36 ريال قطري تقريباً</span>
+                </li>
+                <li className="flex justify-start items-center">
+                  <span className="text-xl w-8 flex-shrink-0 text-right">🇰🇼</span>
+                  <span>الكويت: 3 دينار كويتي تقريباً</span>
+                </li>
+              </ul>
+            </div>
             
             <p className="text-gray-600 font-medium text-base md:text-lg mb-6 text-center">احصلي على جميع الوصفات والأدلة الحصرية مقابل 9.90 دولار فقط</p>
             
@@ -94,6 +117,19 @@ export default function Pricing() {
             >
               <span>احصلي على نسختك الآن مقابل 9.90 دولار</span>
             </motion.a>
+
+            {/* Trust Badges below button */}
+            <div className="mt-4 flex flex-col md:flex-row items-center justify-center gap-2 text-sm text-gray-600 font-medium bg-gray-50/80 py-3 px-4 rounded-xl border border-gray-100 max-w-fit mx-auto">
+              <div className="flex items-center gap-2">
+                <span className="text-xl">💳</span>
+                <span>متوفر عبر Apple Pay والدفع الآمن</span>
+              </div>
+              <span className="hidden md:inline text-gray-300">|</span>
+              <div className="flex items-center gap-2">
+                <ShieldCheck className="w-5 h-5 text-brand-green" />
+                <span>ضمان استرداد الأموال لمدة 7 أيام</span>
+              </div>
+            </div>
 
             {/* Trust Blocks */}
             <div className="mt-10 grid grid-cols-2 md:grid-cols-5 gap-3 md:gap-4 text-sm font-bold text-gray-600 bg-brand-cream/30 p-6 rounded-2xl border border-brand-beige/20">
